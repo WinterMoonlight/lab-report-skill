@@ -1,6 +1,6 @@
 # lab-report-skill
 
-一个用于生成大学物理实验报告的 [Claude Code](https://claude.ai/code) Skill，支持 LaTeX PDF 和 Word 文档输出。
+一个用于生成中国地质大学（武汉）的大学物理实验报告的 [Claude Code](https://claude.ai/code) Skill，支持 LaTeX PDF 和 Word 文档输出。
 
 ## 功能
 
